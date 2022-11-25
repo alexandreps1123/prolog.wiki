@@ -15,7 +15,7 @@ Conceitos básicos de Prolog
     <tr>
       <td>Variáveis</td>
       <td>Iniciadas com maiúsculas ou underscore (_). Somente underscore indica uma variável anônima.</td>
-      <td>X, X1, _Variavel</td>
+      <td>X, X1, _Variavel, _ (variável anônima)</td>
     </tr>
     <tr>
       <td>Átomos</td>
@@ -24,18 +24,18 @@ Conceitos básicos de Prolog
     </tr>
     <tr>
       <td>Inteiros</td>
-      <td>Qualquer sequência numérica que não contenha ponto (.). Caracteres ASCII entre aspas duplas ("") são tratados como listas de inteiros.</td>
-      <td>1, 2, -3, "a"(lista de inteiros)</td>
+      <td>Qualquer sequência numérica que não contenha ponto (.). Caracteres ASCII entre aspas duplas (" ") são tratados como listas de inteiros.</td>
+      <td>1, 2, -3, "a" (lista de inteiros)</td>
     </tr>
     <tr>
       <td>Floats</td>
       <td>Números com um ponto (.) e seguido por pelo menos uma casa decimal.</td>
-      <td>3.1, 2.0, 3.(incorreto)</td>
+      <td>3.1, 2.0, 3. (incorreto)</td>
     </tr>
     <tr>
       <td>Listas</td>
       <td>Sequência de elementos entre [] e separados por vírgulas.</td>
-      <td>[1, 2, 3, 4], [1, a, 1]</td>
+      <td>[1, 2, 3, 4], [1, a, 1] (lista não homogênea)</td>
     </tr>
   </tbody>
 </table>
