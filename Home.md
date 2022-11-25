@@ -1,0 +1,41 @@
+# Welcome to the prolog wiki!
+
+Conceitos básicos de Prolog
+
+## Tipos básicos de dados:
+<table>
+  <thead>
+    <tr>
+      <th>Tipos</th>
+      <th>Conceitos</th>
+      <th>Exemplos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Variáveis</td>
+      <td>Iniciadas com maiúsculas ou underscore (_). Somente underscore indica uma variável anônima.</td>
+      <td>X, X1, _Variavel</td>
+    </tr>
+    <tr>
+      <td>Átomos</td>
+      <td>Constantes, devem ser iniciadas com minúsuclas ou qualquer sequência entre aspas simples.</td>
+      <td>atomo, 'Atomo', '30'</td>
+    </tr>
+    <tr>
+      <td>Inteiros</td>
+      <td>Qualquer sequência numérica que não contenha ponto (.). Caracteres ASCII entre aspas duplas ("") são tratados como listas de inteiros.</td>
+      <td>1, 2, -3, "a"(lista de inteiros)</td>
+    </tr>
+    <tr>
+      <td>Floats</td>
+      <td>Números com um ponto (.) e seguido por pelo menos uma casa decimal.</td>
+      <td>3.1, 2.0, 3.(incorreto)</td>
+    </tr>
+    <tr>
+      <td>Listas</td>
+      <td>Sequência de elementos entre [] e separados por vírgulas.</td>
+      <td>[1, 2, 3, 4], [1, a, 1]</td>
+    </tr>
+  </tbody>
+</table>
