@@ -44,6 +44,18 @@ Conceitos básicos de Prolog
 Um programa em Prolog é formado por uma coleção de fatos e regras.
 Em que os fatos são sempre verdadeiros, mas a regras precisam ser avaliadas.
 
+Regras facilitam a execução de consultas e tornam o programa mais expressivo.
+Regras são dividas em 'cabeça', 'pescoço' e 'corpo'.
+```
+cabeça(+arg) pescoço(:-) corpo(condição(+arg) conectivo(, ou ;) condição(+arg))
+```
+### Conectivos
+Analogia à lógica de 1º ordem
+```
+:-  (se) implicação;
+,   (e)  conjunção;
+;   (;)  disjunção.
+```
 Craindo fatos em Prolog.
 <ul>
   <li>homem(x). - x é um átomo que é um homem.</li>
