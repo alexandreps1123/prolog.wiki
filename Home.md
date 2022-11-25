@@ -51,3 +51,16 @@ Craindo fatos em Prolog.
 </ul>
 
 <strong>predicados</strong> são variáveis que devem ser verdadeiras ou falsas, dependendo de seu valor.
+
+## Conectivo AND (,)
+Pode-se encadear fatos para avaliar uma regra. Por exemplo, segue os seguintes fatos:
+
+homem(andy).
+homem(drew).
+genitor(andy, drew).
+
+Para perguntar se o filho de andy é um homem:
+?- genitor(andy, X),homem(X).
+true.
+
+Porque os fatos diz que 'andy' é genitor de 'drew' que é homem.
