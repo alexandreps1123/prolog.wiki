@@ -61,8 +61,8 @@ genitor(andy, drew).
 
 <ul>
 <li>homem() e genitor() são chamados de <strong>funtor</strong>.</li>
-<li>E os argumentos são chamados de <strong>aridade</strong>.</li>
-<li>homem(andy). : funtor homem de aridade um.</li>
+<li>E a quantidade de átomos do funtor são chamados de <strong>aridade</strong>.</li>
+<li>homem(andy). : functor homem de aridade um.</li>
 <li>genitor(andy, drew). : funtor genitor de aridade dois.</li>
 </ul>
 
@@ -74,3 +74,32 @@ true.
 ```
 
 Porque os fatos diz que 'andy' é genitor de 'drew' que é homem.
+
+## Consultas
+<strong>Memória de trabalho</strong>: representa o estado do problema em um dado instante, existe enquanto uma regra estiver sendo interpretada.
+<br>
+<strong>Máquina de inferências</strong>: responsável pela execução das regras, por determinar quais são relevantes e escolher quais regras utilizar.
+<table>
+  <tbody>
+    <tr>
+      <td>matching</td>
+      <td>Casamento das regras com os dados da Memória de Trabalho. </td>
+    </tr>
+    <tr>
+      <td>unificação</td>
+      <td>Substitui o valor de variáveis para determinar se a consulta é satisfeito pelos fatos ou regras da base.</td>
+    </tr>
+    <tr>
+      <td>resolução</td>
+      <td>Verifica se uma colsulta é consequência lógica lógica dos fatos e regras da base.</td>
+    </tr>
+    <tr>
+      <td>recursão</td>
+      <td>Regras que chamam a si mesmas para realizar demonstrações.</td>
+    </tr>
+    <tr>
+      <td>backtracking</td>
+      <td>Para checar todas as possibilidades de respostas.</td>
+    </tr>
+  </tbody>
+</table>
