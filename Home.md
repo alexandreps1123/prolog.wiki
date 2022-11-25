@@ -39,3 +39,15 @@ Conceitos básicos de Prolog
     </tr>
   </tbody>
 </table>
+
+## Fatos e Regras
+Um programa em Prolog é formado por uma coleção de fatos e regras.
+Em que os fatos são sempre verdadeiros, mas a regras precisam ser avaliadas.
+
+Craindo fatos em Prolog.
+<ul>
+  <li>homem(x). - x é um átomo que é um homem.</li>
+  <li>genitor(x, y). - x é um átomo genitor do átomo y ou que y é gerado a partir de x.</li>
+</ul>
+
+<strong>predicados</strong> são variáveis que devem ser verdadeiras ou falsas, dependendo de seu valor.
